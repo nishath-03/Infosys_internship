@@ -1,0 +1,15 @@
+version: '3.8'
+services:
+  mysqldb:
+    image: mysql:8
+    container_name: farmxchain-mysql
+    ports:
+      - "3306:3306"
+    environment:
+      MYSQL_ROOT_PASSWORD: 1523
+      MYSQL_DATABASE: farmxchain
+    volumes:
+      - mysql_data:/var/lib/mysql
+
+volumes:
+  mysql_data:
